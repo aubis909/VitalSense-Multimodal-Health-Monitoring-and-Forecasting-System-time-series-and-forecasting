@@ -1,0 +1,15 @@
+Rule imitation only. No clinical outcome validation.
+Train snapshots: 1969; test snapshots: 659
+Train records: 494; test records: 165
+              precision    recall  f1-score   support
+
+           0       0.98      1.00      0.99       337
+           1       1.00      0.98      0.99       322
+
+    accuracy                           0.99       659
+   macro avg       0.99      0.99      0.99       659
+weighted avg       0.99      0.99      0.99       659
+
+Confusion matrix [no flag, flag]:
+[[336   1]
+ [  8 314]]
